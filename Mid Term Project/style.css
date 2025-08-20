@@ -1,0 +1,204 @@
+.col-md-6 h1{
+    font-size: 50px;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+}
+
+.banner-1 h3{
+    font-size: 2.2em;
+    padding-top: 20px;
+}
+
+.banner-1-container-fluid{
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px;
+    /* margin-left: 30px;
+    margin-right: 30px; */
+}
+
+.align-items-center {
+    align-items: center !important;
+}
+
+.email{
+    display: flex;
+    border-radius: 30px;
+}
+
+
+
+.email input {
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    width: 200px;
+    height: 50px;
+    padding-left: 10px;
+}
+
+
+button{
+    background-color: black;
+    color: white;
+    /* display: flex; */
+    flex-wrap: wrap;
+    border-radius: 30px;
+    outline: none;
+}
+
+
+.img-fluid-1{
+    width: 400px;
+    overflow: hidden;
+}
+
+
+.col-12 {
+   align-items: center;
+   display: flex;
+   justify-content: center;
+}
+
+
+.col-12-col-sm-12-col-md-4-col-lg-4{
+    display: flex;
+    flex-wrap: wrap;
+    flex: 2;
+    margin: 1px;
+    flex-direction: column;
+}
+
+
+.col-12-col-sm-12-col-md-4-col-lg-4-card2-a{
+     display: flex;
+    flex-wrap: wrap;
+    flex: 2;
+    margin: 1px;
+    flex-direction: column;
+    border: 2px solid black;
+    border-radius: 20px;
+
+}
+
+
+.col-md-6-banner-2heading{
+    flex-wrap: wrap;
+    width: 400px;
+    font-size: 20px;
+}
+
+
+.r-button{
+    background-color: white;
+    color: black;
+}
+
+
+.quantity{
+    display: flex;
+    flex-wrap: wrap;
+    flex: 2;
+    margin: 1px;
+    justify-content: space-around;
+    font-size: 20px;
+}
+
+
+h6{
+    font-size: 30px;
+    /* color: red; */
+}
+
+
+.customer h6{
+    color: red;
+}
+
+
+.office h6{
+    color: blue;
+}
+
+
+.student h6{
+    color: purple;
+}
+
+.col-md-6-banner-2heading h3{
+    font-size: 50px;
+}
+
+
+.img-fluid-2{
+    width: 400px;
+}
+
+
+body{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+
+.card2-heading h3{
+    font-size: 18px;
+}
+
+
+.credit p{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+
+.copy-right{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+
+.container-fluid h1{
+    font-size: 40px;
+}
+/* .container-fluid p{
+    font-size: 25px;
+} */
+
+
+.social-media{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+span{
+    color: green;
+   
+}
+
+
+.container-fluid-4 h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+}
+
+
+.container-fluid-4 p{
+    text-align: center;
+    font-size: 20px;
+}
